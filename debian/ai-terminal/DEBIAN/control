@@ -1,0 +1,22 @@
+Package: ai-terminal
+Version: 1.0.0-1
+Architecture: all
+Maintainer: AI-Terminal Team <ai-terminal@example.com>
+Installed-Size: 13
+Depends: python3 (>= 3.8), python3-requests, python3-psutil, python3-rich
+Recommends: python3-tk
+Section: utils
+Priority: optional
+Homepage: https://github.com/yourusername/ai-terminal
+Description: AI-enhanced Linux terminal with safety guardrails
+ AI-Terminal provides natural language command interpretation for Linux terminals
+ with built-in safety measures and risk assessment. It can execute commands in
+ sandboxed environments and provides both CLI and GUI interfaces.
+ .
+ Features:
+  - Natural language to shell command conversion
+  - Safety guardrails with risk assessment
+  - Sandbox execution (Podman/Bubblewrap)
+  - Resource monitoring
+  - GUI interface
+  - Hardware-aware scaling

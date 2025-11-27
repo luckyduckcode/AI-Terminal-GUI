@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=AI-Terminal
+Exec=ai
+Icon=ai-terminal
+Type=Application
+Categories=Utility;TerminalEmulator;
+Comment=AI-enhanced Linux terminal with safety guardrails

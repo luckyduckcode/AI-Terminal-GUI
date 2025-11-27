@@ -1,0 +1,9 @@
+ai-terminal (1.0.0-1) unstable; urgency=medium
+
+  * Initial release of AI-Terminal
+  * AI-enhanced Linux terminal with safety guardrails
+  * Natural language command interpretation
+  * Sandbox execution environments
+  * CLI, monitor, and GUI interfaces
+
+ -- AI-Terminal Team <ai-terminal@example.com>  Tue, 26 Nov 2025 12:00:00 +0000

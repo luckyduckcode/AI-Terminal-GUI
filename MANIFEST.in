@@ -1,0 +1,8 @@
+include README.md
+include enhancements.md
+include AI-Terminal-Architecture.md
+include requirements.txt
+include ai
+include ai-monitor
+include ai-gui
+recursive-include tests *.py

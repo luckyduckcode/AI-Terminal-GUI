@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# AI-Terminal GUI AppImage AppRun script
+
+# Get the directory where the AppImage is located
+APPDIR="$(dirname "$(readlink -f "$0")")"
+
+# Set up environment
+export PATH="$APPDIR/usr/bin:$PATH"
+export LD_LIBRARY_PATH="$APPDIR/usr/lib:$LD_LIBRARY_PATH"
+
+# Launch the GUI by default
+exec "$APPDIR/usr/bin/ai-gui" "$@"

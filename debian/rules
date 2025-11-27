@@ -1,0 +1,10 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@ --with python3
+
+override_dh_auto_install:
+	dh_auto_install
+	install -d "$(CURDIR)/debian/ai-terminal/usr/share/doc/ai-terminal"
+	install -m 644 README.md "$(CURDIR)/debian/ai-terminal/usr/share/doc/ai-terminal/"
+	install -m 644 LICENSE "$(CURDIR)/debian/ai-terminal/usr/share/doc/ai-terminal/"

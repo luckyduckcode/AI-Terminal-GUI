@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=AI Terminal
+GenericName=AI Terminal
+Comment=AI-enhanced Linux terminal with natural language commands
+Exec=/home/duck/Desktop/ai-terminal for linux/launch-gui.sh
+Icon=/home/duck/Desktop/ai-terminal for linux/AppDir/ai-terminal.svg
+Type=Application
+Categories=Utility;System;TerminalEmulator;
+Keywords=terminal;ai;command;shell;linux;
+StartupWMClass=ai-terminal
+Terminal=false

@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-terminal"
+version = "1.2.0"
+description = "AI-enhanced Linux terminal with safety guardrails"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Shells",
+    "Topic :: Security",
+]
+dependencies = [
+    "requests>=2.25.0",
+    "psutil>=5.8.0",
+    "rich>=10.0.0",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+benchmark = [
+    "pytest-benchmark>=4.0.0",
+]
+
+[project.scripts]
+ai = "cli.main:main"
+ai-monitor = "monitor.monitor:main"
+ai-gui = "gui.gui:main"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/ai-terminal"
+Repository = "https://github.com/yourusername/ai-terminal.git"
+Issues = "https://github.com/yourusername/ai-terminal/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]

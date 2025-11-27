@@ -1,0 +1,46 @@
+# AI-Terminal GUI - Quick Start
+
+Welcome to AI-Terminal! This is a self-contained GUI application for AI-enhanced Linux commands.
+
+## 🚀 Quick Start (3 Easy Steps)
+
+1. **Extract**: Unzip this folder to any location on your Linux system
+2. **Run Setup**: Double-click `setup-gui.sh` (or run `./setup-gui.sh` in terminal)
+3. **Launch**: Double-click the "AI Terminal" icon on your desktop!
+
+## 📁 What's Included
+
+- `AI-Terminal-GUI.AppImage` - The main application (35MB)
+- `Run-GUI.sh` - Simple launcher script
+- `setup-gui.sh` - Setup script for desktop integration
+- `AI-Terminal.desktop` - Desktop shortcut (copy to ~/Desktop)
+- `ai-terminal.svg` - Application icon
+- `README.md` - Full documentation
+- `LICENSE` - License information
+
+## 🎯 How to Use
+
+- **Double-click** the desktop icon to launch
+- Type natural language commands like:
+  - "list all files in current directory"
+  - "show system information"
+  - "create a new folder called projects"
+- The AI will convert your English into safe Linux commands
+
+## 🔧 Manual Launch Options
+
+If setup doesn't work, you can launch manually:
+- `./Run-GUI.sh` - Simple launcher
+- `./AI-Terminal-GUI.AppImage` - Direct AppImage launch
+
+## 🆘 Troubleshooting
+
+- Make sure the AppImage is executable: `chmod +x AI-Terminal-GUI.AppImage`
+- If GUI doesn't start, you may need: `sudo apt install python3-tk`
+- Works on any Linux distribution (Ubuntu, Fedora, etc.)
+
+## 📞 Support
+
+For issues or questions, check the README.md file or visit the project repository.
+
+Enjoy using AI-Terminal! 🤖
